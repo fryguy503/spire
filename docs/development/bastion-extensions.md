@@ -1,6 +1,6 @@
-# Combined master and Bastion extensions
+# Bastion branch and extensions
 
-This fork combines Valorith master at `1e41e986` with the achievement release branch at `8b601230`. The original histories remain in Git. Releases and updater downloads use `fryguy503/spire`.
+The `Bastion` branch combines Valorith Spire with the achievement editors and Bastion features from this fork. Releases and updater downloads use `fryguy503/spire`.
 
 ## Kinbound item settings
 
@@ -30,6 +30,6 @@ The list is a database snapshot. The running server rechecks loaded rules, invit
 
 ## Build and release
 
-Use Node 20 and Go 1.23.12. The GitHub **Manual Release** workflow installs locked frontend dependencies, builds the embedded EQ Sage assets and Vue application, packs the frontend, and publishes Linux/Windows Spire ZIPs plus server installers. The top changelog entry is marked Beta, so the combined release is a GitHub prerelease.
+Use the Node version in `.node-version` and Go 1.23.12. The GitHub **Manual Release** workflow installs locked frontend dependencies, builds the embedded EQ Sage assets and Vue application, packs the frontend, and publishes Linux/Windows Spire ZIPs plus server installers. The top changelog entry is marked Beta, so the combined release is a GitHub prerelease.
 
 The repository is public. Publication to `fryguy503/spire` does not deploy a running Bastion server or apply its database migrations. Discord release messages are off unless the repository owner explicitly enables `SPIRE_DISCORD_RELEASE_ANNOUNCEMENTS`.

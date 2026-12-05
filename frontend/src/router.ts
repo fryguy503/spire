@@ -392,6 +392,11 @@ const router = new Router({
           meta: {title: "Character Achievements"},
         },
         {
+          path: 'player-support',
+          component: () => import('./views/admin/player-support/PlayerSupport.vue'),
+          meta: {title: "Player Support"},
+        },
+        {
           path: 'inventory-keyring',
           component: () => import('./views/admin/inventory-keyring/InventoryKeyringEditor.vue'),
           meta: {title: "Inventory & Keyring"},
@@ -478,6 +483,11 @@ const router = new Router({
           path: ROUTE.ADMIN_SERVER_UPDATE,
           component: () => import('./views/admin/server-update/ServerUpdate.vue'),
           meta: {title: "Server Update"},
+        },
+        {
+          path: ROUTE.ADMIN_RESTART_SCHEDULES,
+          component: () => import('./views/admin/RestartSchedules.vue'),
+          meta: {title: "Restart Schedules"},
         },
         {
           path: ROUTE.ADMIN_CLIENT_FILE_DOWNLOADS,

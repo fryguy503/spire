@@ -1,3 +1,53 @@
+## [5.10.0] (Beta) 11/10/2026
+
+**Player Support: new tools**
+* Items: trace an item across the account and return it by parcel.
+* Quests & progress: fix task steps, remove tasks and expedition lockouts, and view flags and keys.
+* Account Action: kick, suspend, ban, or revoke chat. The player is mailed a notice.
+* Restore experience from a corpse, and move buried corpses.
+* Linked accounts (shared IP addresses, masked) and the account's /bug reports.
+* Every change to a player's data needs a reason, recorded on the case and in the audit log.
+
+**Player Support: workflow**
+* Assign, escalate and categorize cases, and name a reported player.
+* Unanswered cases are flagged after 30 minutes and Overdue after 2 hours.
+* Select mode acts on up to 50 cases at once.
+* Resolving can send a saved reply and clear the petition in game.
+* Account notes, a view of who else is on a case, keyboard shortcuts (press ?), and a pending count on the navigation button.
+
+**Player Support: talking to players**
+* Game Master messages arrive as a tell from "(GM) Game Master", or a persona name, and as an on-screen marquee.
+* Mail sent to GameMaster joins the player's case, and players are alerted in game to new mail.
+* A tell that reaches an AFK player is also mailed to them.
+* A new shared look for the queue, timeline, Live chat and tool dialogs.
+
+**Upgrading**
+* The new in-game features need the updated companion EQEmu patch: update Spire first, then rebuild World, zone and UCS (see docs/player-support-chat.md). Without it they turn off and the rest works as before.
+* New permissions: Player Support Chat Logs and Player Support Linked Accounts.
+
+**Player Operations**
+* Suspending or banning now sets the account status, so World blocks the login. Staff accounts are refused.
+* Edits are refused while the character is in game, because the game would overwrite them.
+
+## [5.9.0] (Beta) 11/9/2026
+
+**Player Support (new Server Admin tool)**
+* Work in-game petitions in one inbox: claim, wait and resolve cases, add private notes, and record a resolution summary. Cases keep the original petition after EQEmu clears it.
+* Reply by mail or send parcels from the case. Every delivery is recorded on the case timeline.
+* Move a character to a zone's safe point, exact coordinates, their bind point or another player, and move corpses. A reason is required and recorded.
+* Review the account's player events around the filing time, compare inventory snapshots and restore missing items as parcels, and see the account's earlier cases or merge them into the open one.
+* Share saved replies across staff, get desktop, sound or Discord alerts for new petitions, and track response times in Insights.
+* Live chat with players in game, and players' #petition command, need the companion EQEmu patch (see docs/player-support-chat.md). Without it, those features turn off and the rest works as usual.
+* Access is controlled by the new Player Support permission.
+
+**Other**
+* The GM parcel composer is shared between Mail & Parcels and Player Support.
+* Fixed a race in the World telnet connection pool.
+
+## [5.8.0] 11/6/2026
+
+* Server Restart Scheduler now available!
+
 ## [5.7.5] (Beta) 9/22/2026
 
 * Fixed Inventory & Keyring database errors when loading the character directory, inventory, and snapshot history on current EQEmu databases.
